@@ -1,0 +1,36 @@
+metric,value,orders,users,share_pct
+provider_success,Yookassa,134437,40857,51.9
+provider_success,TipTopPay,1036,656,5.1
+provider_success,Heleket,384,287,6.2
+provider_success,provider_unknown,149,125,100.0
+order_status,paid,69942,29022,51.4
+order_status,failed,53929,28080,39.7
+order_status,pending,12135,5697,8.9
+month_success,2025-04,22,,13.6
+month_success,2025-05,1019,,0.6
+month_success,2025-06,330,,54.5
+month_success,2025-07,1137,,54.2
+month_success,2025-08,1940,,55.4
+month_success,2025-09,2211,,58.0
+month_success,2025-10,2549,,57.0
+month_success,2025-11,3849,,55.0
+month_success,2025-12,7741,,52.0
+month_success,2026-01,6920,,47.4
+month_success,2026-02,6997,,50.6
+month_success,2026-03,8939,,56.4
+month_success,2026-04,8582,,60.9
+month_success,2026-05,13151,,49.3
+month_success,2026-06,15129,,35.0
+month_success,2026-07,13627,,55.0
+month_success,2026-08,18270,,53.9
+month_success,2026-09,23593,,55.0
+failed_amount,249.00,22341,,41.4
+failed_amount,30.00,12620,,23.4
+failed_amount,279.00,5285,,9.8
+failed_amount,499.00,3136,,5.8
+failed_amount,179.00,2433,,4.5
+failed_amount,20.00,2211,,4.1
+failed_amount,149.00,1144,,2.1
+failed_amount,10.00,791,,1.5
+retry_after_failure,оплатили позже,9849,28080,35.1
+retry_after_failure,не оплатили,18231,28080,64.9
